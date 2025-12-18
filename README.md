@@ -5,7 +5,7 @@ The system analyzes facial landmarks, head pose, and eye alignment to estimate u
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project demonstrates how real-time computer vision systems can be designed to:
 - Handle noisy signals
@@ -17,7 +17,7 @@ Instead of reacting to raw frame-level signals, the system uses **temporal reaso
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Real-time face landmark detection** using MediaPipe Face Mesh  
 - **Head pose estimation** (yaw & pitch) with geometric modeling  
@@ -29,7 +29,7 @@ Instead of reacting to raw frame-level signals, the system uses **temporal reaso
 
 ---
 
-## 🧠 How Attention Is Modeled
+## How Attention Is Modeled
 
 The system fuses multiple weak signals instead of relying on a single cue:
 
@@ -47,7 +47,7 @@ This avoids common pitfalls in real-time vision systems.
 
 ---
 
-## 🔐 Privacy Considerations
+## Privacy Considerations
 
 - No audio capture
 - No video or image storage
@@ -58,7 +58,7 @@ This design intentionally avoids invasive data collection.
 
 ---
 
-## 🧪 Testing & Validation
+## Testing & Validation
 
 The system was manually tested under:
 - Different lighting conditions
@@ -71,7 +71,7 @@ Visual overlays were added to validate pose estimation and scoring behavior in r
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 attention-monitor/
@@ -92,7 +92,7 @@ attention-monitor/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Requirements
 - Python 3.10 or 3.11 (recommended for MediaPipe stability)
